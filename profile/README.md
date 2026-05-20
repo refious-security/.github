@@ -39,20 +39,21 @@ Real-world exploit analysis, attack simulation, vulnerability discovery, and pro
 
 ## Methodology
 
-Our security process combines deep human protocol intelligence with advanced adversarial tooling:
+Our security process combines deep human protocol intelligence with advanced adversarial research workflows.
 
-- **Adversarial Threat Modeling:** Mapping global state, trust boundaries, and functional invariants under stress.
-- **Manual Architecture Review:** Line-by-line inspection focused on integration logic and cross-chain assumptions.
-- **Stateful & Stateless Fuzzing:** Simulating thousands of pseudo-random transaction flows to force unhandled edge cases.
-- **Economic Logic Validation:** Testing resilience against flash-loans, oracle synchronization failure, and sandwich vectors.
-- **Exploit PoC Development:** Writing functional exploit scripts to prove Critical/High vulnerabilities beyond doubt.
+- Adversarial threat modeling focused on trust boundaries, state transitions, and systemic failure conditions.
+- Manual architecture review targeting protocol logic, integration complexity, and cross-chain assumptions.
+- Adversarial execution simulation designed to surface edge-case behaviors and unsafe execution paths.
+- Economic & incentive validation across liquidity flows, oracle dependencies, and governance mechanics.
+- Exploit PoC development used to validate critical vulnerabilities under realistic attack conditions.
+- Intelligence-assisted research workflows accelerating infrastructure mapping and adversarial analysis.
 
 We prioritize systemic anomalies affecting:
-- User funds & TVL solvency
+- User fund safety & protocol solvency
 - Cross-chain settlement integrity
-- Protocol access control & multisig configurations
-- Oracle & data-feed synchronization
-- Governance system latency
+- Access control & privileged execution
+- Oracle synchronization & dependency risk
+- Governance latency & operational assumptions
 
 ---
 
